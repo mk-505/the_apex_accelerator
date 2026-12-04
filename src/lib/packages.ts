@@ -51,7 +51,7 @@ export const packages: ApexPackage[] = [
     paymentPlan: '3 × $400',
     tagline: '“Keep me on track while I do it.”',
     bestFor: 'Grades 9–11 building their profile',
-    inheritsFrom: 'Apex Strategy, plus 3 months of coaching',
+    inheritsFrom: 'Apex Strategy, plus 1.5–3 months of coaching',
     features: [
       'Six 45-minute coaching sessions, every two weeks',
       'Milestone tracking against the roadmap',
@@ -59,7 +59,7 @@ export const packages: ApexPackage[] = [
       'Ongoing community support in Discord',
       'Networking guidance: learn how to reach out to university students, researchers, and industry professionals',
       'Passion project guidance: scoping, planning, progress check-ins',
-      'Updated roadmap at the end of 3 months with the next-phase plan',
+      'Updated roadmap at the end of the program with the next-phase plan',
     ],
     promise: 'A plan only works if you follow it. We make sure you do.',
     cta: 'Start Momentum',
@@ -71,7 +71,7 @@ export const packages: ApexPackage[] = [
     paymentPlan: '6 × $500',
     tagline: '“Help me actually do it.”',
     bestFor: 'Grades 11–12 heading into applications',
-    inheritsFrom: 'Apex Momentum, extended to 6 months, plus',
+    inheritsFrom: 'Apex Momentum, extended to 3–6 months, plus',
     features: [
       'Coaching every two weeks for the full 6 months (12 sessions total)',
       'Final school and program list with an application strategy for each',

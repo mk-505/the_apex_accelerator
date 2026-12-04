@@ -10,7 +10,7 @@ const comparison: { row: string; values: [Cell, Cell, Cell] }[] = [
   { row: 'Scholarship shortlist', values: [true, true, true] },
   { row: 'Apex resource library', values: [true, true, true] },
   { row: '30-minute follow-up call', values: [true, true, true] },
-  { row: '45-minute coaching sessions', values: [false, '6 over 3 months', '12 over 6 months'] },
+  { row: '45-minute coaching sessions', values: [false, '6 over 1.5–3 months', '12 over 3–6 months'] },
   { row: 'Milestone tracking', values: [false, true, true] },
   { row: 'Message support between sessions', values: [false, true, true] },
   { row: 'Ongoing Discord community support', values: [false, true, true] },

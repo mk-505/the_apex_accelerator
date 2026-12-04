@@ -1,6 +1,6 @@
 import { Moon, Sun } from 'lucide-react';
 
-// Dark is the default theme. The saved choice is applied before first paint by the inline script in
+// Light is the default theme. The saved choice is applied before first paint by the inline script in
 // index.html; icons switch via CSS (.icon-when-dark / .icon-when-light) so there is no render state.
 export const THEME_STORAGE_KEY = 'apex-theme';
 
