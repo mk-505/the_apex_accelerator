@@ -147,8 +147,6 @@ export const Packages = () => {
                   CAD
                 </span>
               </div>
-              {pkg.paymentPlan && <p className="mt-1 text-xs text-muted-foreground">or {pkg.paymentPlan}</p>}
-
               {pkg.bestFor && (
                 <p className="mt-4 rounded-lg border border-section-border bg-section-muted px-3 py-2 text-xs text-foreground/85">
                   <span className="font-semibold text-primary">Best for:</span> {pkg.bestFor}

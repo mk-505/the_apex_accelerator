@@ -88,9 +88,6 @@ const DiscoveryCall = () => {
               <span className="text-sm font-semibold text-primary">{formatPrice(selectedPackage.price)} CAD</span>
             </div>
             <p className="mt-2 text-sm text-muted-foreground">{selectedPackage.promise}</p>
-            {selectedPackage.paymentPlan && (
-              <p className="mt-1 text-xs text-muted-foreground">Payment plan available: {selectedPackage.paymentPlan}</p>
-            )}
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
               Mention {selectedPackage.name} when you book and we&apos;ll confirm it fits before anything is paid.
               Prefer to skip the call? Email{" "}

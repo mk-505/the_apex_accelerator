@@ -27,9 +27,6 @@ const faqs = [
       'Start with Apex Strategy. If you upgrade to Apex Momentum or Apex Advantage within 30 days, the full $249 is credited toward your new package.',
   },
   {
-    question: 'Do you offer payment plans?',
-    answer:
-      'Yes. Apex Momentum is $1,199 CAD, or 3 monthly payments of $400. Apex Advantage is $2,999 CAD, or 6 monthly payments of $500. Apex Strategy is a single payment of $249 CAD.',
   },
   {
     question: 'Can I add application support to Strategy or Momentum?',

@@ -7,7 +7,6 @@ export type ApexPackage = {
   slug: PackageSlug;
   name: string;
   price: number;
-  paymentPlan?: string;
   tagline: string;
   bestFor?: string;
   summary?: string;
@@ -48,7 +47,6 @@ export const packages: ApexPackage[] = [
     slug: 'momentum',
     name: 'Apex Momentum',
     price: 1199,
-    paymentPlan: '3 × $400',
     tagline: '“Keep me on track while I do it.”',
     bestFor: 'Grades 9–11 building their profile',
     inheritsFrom: 'Apex Strategy, plus 1.5–3 months of coaching',
@@ -68,7 +66,6 @@ export const packages: ApexPackage[] = [
     slug: 'advantage',
     name: 'Apex Advantage',
     price: 2999,
-    paymentPlan: '6 × $500',
     tagline: '“Help me actually do it.”',
     bestFor: 'Grades 11–12 heading into applications',
     inheritsFrom: 'Apex Momentum, extended to 3–6 months, plus',

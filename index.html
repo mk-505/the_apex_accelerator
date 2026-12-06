@@ -5,9 +5,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- Default to light mode, while honoring a saved theme choice before first paint. -->
+  <!-- Start in light mode. -->
   <script>
-    try { if (localStorage.getItem('apex-theme') !== 'dark') document.documentElement.classList.add('light'); } catch (e) { document.documentElement.classList.add('light'); }
+    document.documentElement.classList.add('light');
   </script>
 
   <!-- Primary Meta Tags -->
