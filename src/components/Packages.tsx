@@ -1,4 +1,4 @@
-import { Check, Minus } from 'lucide-react';
+import { Check, Minus, Sparkles } from 'lucide-react';
 import { formatPrice, packages, UPGRADE_CREDIT } from '@/lib/packages';
 
 type Cell = boolean | string;
@@ -9,17 +9,19 @@ const comparison: { row: string; values: [Cell, Cell, Cell] }[] = [
   { row: 'Reach / match / safe school list', values: [true, true, true] },
   { row: 'Scholarship shortlist', values: [true, true, true] },
   { row: 'Apex resource library', values: [true, true, true] },
-  { row: 'Dedicated coaching sessions personalized to your roadmap', values: [false, '6 × 45 minutes over 1.5–3 months', '12 × 45 minutes over 3–6 months'] },
-  { row: 'Milestone tracking', values: [false, true, true] },
+  { row: 'Dedicated, personalized coaching to put your roadmap into action and build your profile', values: [false, true, true] },
+  { row: 'Coaching term', values: [false, '1.5–3 months', 'Extended: 3–6 months'] },
+  { row: 'Milestone tracking against your roadmap', values: [false, true, true] },
+  { row: 'Accountability with daily check-ins and schedule building', values: [false, true, true] },
   { row: '24/7 message support', values: [false, true, true] },
-  { row: 'Brainstorming for scholarship and university application questions', values: [false, true, true] },
   { row: 'Ongoing Discord community support', values: [false, true, true] },
+  { row: 'Brainstorming for scholarship and university application questions', values: [false, true, true] },
   { row: 'Passion project guidance', values: [false, true, true] },
   { row: 'Updated next-phase roadmap', values: [false, true, true] },
-  { row: 'Final school list + strategy per school', values: [false, false, true] },
-  { row: 'Essay and application editing', values: [false, false, true] },
-  { row: 'Scholarship application support', values: [false, false, true] },
-  { row: 'Mock interview prep', values: [false, false, true] },
+  { row: 'Mentor-guided brainstorming for each university application question', values: [false, false, true] },
+  { row: 'Multiple rounds of essay and supplementary application edits', values: [false, false, true] },
+  { row: 'Scholarship essay guidance and reference strategy', values: [false, false, true] },
+  { row: 'Mock interview practice with feedback', values: [false, false, true] },
   { row: 'Networking guidance for connecting with students, researchers, and professionals', values: [false, true, true] },
 ];
 
@@ -162,10 +164,10 @@ export const Packages = () => {
               )}
 
               {pkg.slug !== 'strategy' && (
-                <p className="mb-4 text-xs leading-relaxed text-muted-foreground">
-                  Coaching is tailored to your needs. The points below are some of the ways we may use your sessions
-                  based on your roadmap.
-                </p>
+                <div className="mb-4 flex gap-2.5 rounded-lg border border-primary/20 bg-primary/5 px-3 py-2.5 text-xs leading-relaxed text-muted-foreground">
+                  <Sparkles className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
+                  <p>Coaching is personalized to your needs and roadmap. The points below are examples of how we can support you.</p>
+                </div>
               )}
 
               <ul className="space-y-2.5">
