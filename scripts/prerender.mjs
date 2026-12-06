@@ -43,10 +43,13 @@ for (const page of pages) {
   html = setMeta(html, "property", "og:url", page.canonical);
   html = setMeta(html, "property", "og:title", page.title);
   html = setMeta(html, "property", "og:description", page.description);
+  if (page.ogType) html = setMeta(html, "property", "og:type", page.ogType);
   html = setMeta(html, "name", "twitter:title", page.title);
   html = setMeta(html, "name", "twitter:description", page.description);
 
-  fs.writeFileSync(path.join(dist, page.file), html);
+  const outputFile = path.join(dist, page.file);
+  fs.mkdirSync(path.dirname(outputFile), { recursive: true });
+  fs.writeFileSync(outputFile, html);
   console.log(`prerendered ${page.path} -> dist/${page.file} (${(html.length / 1024).toFixed(1)} kB)`);
 }
 

@@ -8,6 +8,7 @@ import { useEffect, useRef } from "react";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import DiscoveryCall from "./pages/DiscoveryCall";
+import ArticlePage from "./pages/ArticlePage";
 
 const queryClient = new QueryClient();
 
@@ -42,6 +43,7 @@ export const AppRoutes = () => (
   <Routes>
     <Route path="/" element={<Index />} />
     <Route path="/discovery-call" element={<DiscoveryCall />} />
+    <Route path="/articles/:slug" element={<ArticlePage />} />
     <Route path="/workshops" element={<Navigate to="/discovery-call" replace />} />
     <Route path="/application" element={<Navigate to="/discovery-call" replace />} />
     {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE, AND TO src/seo.ts SO THEY ARE PRE-RENDERED */}

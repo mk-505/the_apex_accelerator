@@ -1,5 +1,6 @@
 // Per-page <head> values. scripts/prerender.mjs writes these into each pre-rendered HTML file,
 // so crawlers and AI tools see the right title and description without running JavaScript.
+import { articles } from './content/articles';
 
 export type PageMeta = {
   path: string;
@@ -8,6 +9,7 @@ export type PageMeta = {
   description: string;
   canonical: string;
   robots: string;
+  ogType?: 'article' | 'website';
 };
 
 const SITE = 'https://apexaccelerator.ca';
@@ -32,6 +34,15 @@ export const pages: PageMeta[] = [
     canonical: `${SITE}/discovery-call`,
     robots: INDEX,
   },
+  ...articles.map((article) => ({
+    path: `/articles/${article.slug}`,
+    file: `articles/${article.slug}.html`,
+    title: article.title,
+    description: article.description,
+    canonical: `${SITE}/articles/${article.slug}`,
+    robots: INDEX,
+    ogType: 'article' as const,
+  })),
   {
     path: '/404',
     file: '404.html',

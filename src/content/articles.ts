@@ -12,6 +12,7 @@ export type GuideArticle = {
   description: string;
   category: string;
   readingTime: string;
+  publishedAt: string;
   intro: string;
   sections: GuideSection[];
   sources?: { label: string; href: string }[];
@@ -20,11 +21,12 @@ export type GuideArticle = {
 export const articles: GuideArticle[] = [
   {
     slug: 'high-school-university-profile-grade-by-grade',
-    title: 'How to Build a Strong University Application Profile in High School',
+    title: 'Build a Strong University Application Profile in High School',
     description:
-      'A practical, grade-by-grade guide for Canadian students: choose a direction, build meaningful experiences, and turn your progress into a clear university application story.',
+      'A grade-by-grade guide for Canadian students on choosing priorities, building meaningful experience, and shaping a clear university application profile.',
     category: 'High school planning',
     readingTime: '9 min read',
+    publishedAt: '2026-12-06',
     intro:
       'A strong university profile is not a contest to collect the most clubs, awards, and leadership titles. It is a record of how your interests developed, what you did with them, and what you learned along the way. You do not need your whole future figured out in Grade 9. You do need a way to make thoughtful decisions as you go.',
     sections: [
@@ -87,11 +89,12 @@ export const articles: GuideArticle[] = [
   },
   {
     slug: 'how-to-find-research-opportunities-high-school',
-    title: 'How High School Students Can Find Research Opportunities',
+    title: 'Find High School Research Opportunities: A Student Guide',
     description:
-      'A step-by-step guide to exploring research in high school, finding realistic mentors, writing thoughtful outreach emails, and building an independent project if a lab role is not available.',
+      'Learn how to find research opportunities, write thoughtful outreach emails, and build an independent project if a high school lab placement is unavailable.',
     category: 'Research and projects',
     readingTime: '10 min read',
+    publishedAt: '2026-12-06',
     intro:
       'Research experience can be valuable, but a formal university lab placement is not the only meaningful route—and it is not available to every student. The strongest first step is to learn how a field asks questions, then find a safe, realistic way to contribute or investigate one yourself.',
     sections: [
@@ -157,11 +160,12 @@ export const articles: GuideArticle[] = [
   },
   {
     slug: 'canadian-scholarship-planning-guide-high-school',
-    title: 'A Practical Scholarship Planning Guide for Canadian High School Students',
+    title: 'Scholarships in Canada: A High School Planning Guide',
     description:
-      'Learn how to find scholarships in Canada, assess eligibility, build a manageable calendar, and prepare stronger applications without relying on one giant scholarship list.',
+      'Find scholarships in Canada, check eligibility, manage deadlines, and prepare stronger applications with a practical plan for high school students.',
     category: 'Scholarships',
     readingTime: '9 min read',
+    publishedAt: '2026-12-06',
     intro:
       'Scholarship planning is easier when you treat it as a steady search-and-prepare process, not a last-minute hunt for free money. Awards differ widely: some recognize academic achievement, some community contribution or a particular background, and others are tied to a school, program, employer, or local organization.',
     sections: [
@@ -221,16 +225,17 @@ export const articles: GuideArticle[] = [
       },
     ],
     sources: [
-      { label: 'Government of Canada: Student grants and loans', href: 'https://www.canada.ca/en/services/benefits/education/student-aid.html' },
+      { label: 'Government of Canada: Scholarships', href: 'https://www.canada.ca/en/services/benefits/education/student-aid/scholarships.html' },
     ],
   },
   {
     slug: 'extracurriculars-university-applications-depth-over-quantity',
-    title: 'Extracurriculars for University Applications: Depth Over Quantity',
+    title: 'Extracurriculars for University: Depth Over Quantity',
     description:
-      'A practical framework for choosing extracurricular activities, showing real contribution, and describing your impact without collecting titles or exaggerating results.',
+      'Learn to choose extracurriculars, show meaningful contribution, and describe your activities honestly in university applications.',
     category: 'Activities and profile building',
     readingTime: '8 min read',
+    publishedAt: '2026-12-06',
     intro:
       'There is no magic number of extracurriculars that guarantees a strong application. Requirements vary by program, and many Canadian programs focus heavily on academic prerequisites and grades. Where activities are considered, the useful question is not “How many can I list?” but “What can I explain truthfully about how I used my time?”',
     sections: [
@@ -292,11 +297,12 @@ export const articles: GuideArticle[] = [
   },
   {
     slug: 'ontario-university-application-timeline-grade-12',
-    title: 'Ontario University Application Timeline for Grade 12 Students',
+    title: 'Ontario University Applications: Grade 12 Timeline',
     description:
-      'A clear planning timeline for Ontario Grade 12 applicants, from program research and OUAC setup to supplementary applications, offers, and final conditions. Always verify dates with official sources.',
+      'Plan Ontario Grade 12 applications with a timeline for OUAC, supplementary applications, deadlines, offers, and official program requirements.',
     category: 'Applications and timelines',
     readingTime: '10 min read',
+    publishedAt: '2026-12-06',
     intro:
       'An application timeline is a planning tool, not a substitute for official deadlines. Dates, requirements, and offer conditions can differ by program and change from year to year. Use this guide to organize the work, then confirm every date and instruction on OUAC and each university’s own admissions pages.',
     sections: [
@@ -354,11 +360,12 @@ export const articles: GuideArticle[] = [
   },
   {
     slug: 'how-to-answer-university-supplementary-application-questions',
-    title: 'How to Answer University Supplementary Application Questions',
+    title: 'Answer University Supplementary Application Prompts',
     description:
-      'A practical method for interpreting university supplementary prompts, choosing strong examples, structuring concise answers, and revising without losing your own voice.',
+      'A step-by-step guide to interpreting supplementary prompts, choosing strong examples, drafting concise answers, and revising in your own voice.',
     category: 'Applications and writing',
     readingTime: '9 min read',
+    publishedAt: '2026-12-06',
     intro:
       'Supplementary questions are not invitations to sound impressive at any cost. They help a program understand how you think, what you have done, and how you might contribute. Your best answers are specific, responsive to the prompt, and recognizably yours.',
     sections: [
@@ -408,6 +415,369 @@ export const articles: GuideArticle[] = [
           { title: 'Pass four: edit for clarity', detail: 'Read aloud, cut repeated ideas, check the word count, and verify names and facts.' },
           { title: 'Pass five: get focused feedback', detail: 'Ask a reader whether the answer is clear and responsive. Keep ownership of the choices and final wording.' },
         ],
+      },
+    ],
+  },
+  {
+    slug: 'how-to-start-a-passion-project-in-high-school',
+    title: 'How to Start a Passion Project in High School',
+    description:
+      'Turn an interest into a manageable high school project: choose a real problem, plan a small first version, get feedback, and show what you learned.',
+    category: 'Projects and initiative',
+    readingTime: '8 min read',
+    publishedAt: '2026-12-06',
+    intro:
+      'A passion project does not need a nonprofit, a large audience, or a polished brand. It needs a question or problem you care about, a first step small enough to finish, and a way to learn whether your work is useful. Starting modestly makes it easier to improve the idea instead of getting stuck planning an impressive launch.',
+    sections: [
+      {
+        heading: 'Start with a problem you can observe',
+        paragraphs: [
+          'Begin with something specific that you have noticed in a class, neighbourhood, community, or subject you enjoy. “I want to help people” is a good value but too broad for a first project. “New students at my school have trouble finding reliable information about clubs” gives you somewhere to investigate.',
+          'Before building a solution, ask a few people affected by the problem what they currently do and what gets in the way. Listen for needs you had not considered. You are looking for a project that responds to reality, not just an idea that sounds impressive on an application.',
+        ],
+        callout: {
+          title: 'A project question should fit in one sentence',
+          text: 'For example: “Can a simple weekly study-planning sheet help students in my class start assignments earlier?” Keep the first version narrow enough to try within a month.',
+        },
+      },
+      {
+        heading: 'Use a four-part project brief',
+        steps: [
+          { title: 'Need', detail: 'Who experiences the problem, and what have you observed or heard that supports your understanding?' },
+          { title: 'First version', detail: 'What is the smallest useful thing you can make, organize, teach, test, or share?' },
+          { title: 'Feedback', detail: 'Who can review it safely and honestly? What question will you ask them?' },
+          { title: 'Evidence', detail: 'What will you record to understand whether the project helped? Choose a measure you can actually collect.' },
+        ],
+      },
+      {
+        heading: 'Build a first version before you build an organization',
+        paragraphs: [
+          'If students need club information, start with a one-page guide and ask a small group whether it answers their questions. If you care about local biodiversity, document a carefully chosen area using an established identification guide and share observations with an appropriate local group. If you enjoy coding, make one tool that solves a problem you personally understand before creating a platform for everyone.',
+          'A pilot teaches you what to change. It also limits the time and money you risk before you know whether the idea works. Set a short test period, decide in advance what feedback you need, and let the result guide your next version.',
+        ],
+        bullets: [
+          'Set a four-week first milestone, not a vague promise to work on it all year.',
+          'Write down the tasks, who is responsible, and what resources you need.',
+          'Ask permission before using school space, logos, equipment, or another organization’s name.',
+          'Credit collaborators and describe your own role precisely.',
+        ],
+      },
+      {
+        heading: 'Protect participants, privacy, and your own time',
+        paragraphs: [
+          'If a project involves other people, especially minors, get guidance from a teacher, parent, or responsible organization before collecting information, taking photographs, or publishing anyone’s words. Do not gather sensitive health, financial, or personal information for a casual school project. Use public or appropriately approved data and explain how it will be used.',
+          'Choose a weekly time limit that works alongside school, work, family responsibilities, and rest. A project that continues at a sustainable pace is usually more useful than an ambitious launch followed by burnout. It is okay to pause or stop when the evidence shows that the idea is not helping.',
+        ],
+      },
+      {
+        heading: 'Keep a project log so the learning is visible',
+        paragraphs: [
+          'Once a week, note what you intended to do, what happened, what you heard, and what you will change. Save drafts and dated versions. If you track outcomes, record how you measured them and what the number does not tell you. Do not claim causation when you only observed a change alongside other factors.',
+        ],
+        bullets: [
+          'What did I make or do this week?',
+          'What did a user, participant, or mentor tell me?',
+          'What did not work as expected?',
+          'What is the next test or decision?',
+        ],
+        callout: {
+          title: 'How to describe it later',
+          text: 'Explain the need, your actions, what changed, and what you learned. A modest result described honestly is more credible than a huge impact claim you cannot support.',
+        },
+      },
+    ],
+  },
+  {
+    slug: 'how-to-ask-for-a-scholarship-reference',
+    title: 'How to Ask for a Scholarship Reference',
+    description:
+      'Choose the right scholarship referee, make a clear and timely request, share useful context, and follow up respectfully without writing the letter for them.',
+    category: 'Scholarships',
+    readingTime: '7 min read',
+    publishedAt: '2026-12-06',
+    intro:
+      'A strong reference helps a scholarship committee understand qualities it cannot see from grades or an activity list. The best person is usually someone who has directly observed the work or character the award asks about—not simply the person with the most impressive title.',
+    sections: [
+      {
+        heading: 'Read the award instructions before choosing a referee',
+        paragraphs: [
+          'First check who is allowed to provide the reference. Some awards request a teacher, coach, employer, community leader, or someone who can speak to a particular type of contribution. Others may exclude relatives or require a specific form. The award’s current instructions decide what is acceptable.',
+          'Then identify what the committee wants to understand. A scholarship focused on community service needs a referee who has seen your contribution. An academic award may call for a teacher who can speak to your learning habits and growth. One person may not be the best reference for every scholarship.',
+        ],
+      },
+      {
+        heading: 'Ask early and make it easy to say no',
+        paragraphs: [
+          'Ask in person or by a clear email several weeks before the deadline whenever possible. Tell the person which award you are applying for, why you thought of them, what the reference involves, and the exact submission deadline. Ask whether they feel they can provide a supportive reference; do not assume their agreement.',
+          'If the deadline is close, be transparent rather than pressuring them. A referee may be busy or may not know your work well enough to write a useful letter. Thank them either way and ask someone else if needed.',
+        ],
+      },
+      {
+        heading: 'Share a concise reference packet',
+        paragraphs: [
+          'Once the referee agrees, send the materials in one organized message. This saves time and helps them write accurately. Do not send a long autobiography or attempt to dictate what they should say.',
+        ],
+        bullets: [
+          'The award name, purpose, eligibility criteria, and exact deadline.',
+          'Submission instructions and any form or link they must use.',
+          'A current resume or short activity summary, if useful.',
+          'Two or three experiences they personally witnessed that relate to the award.',
+          'A short note about what you hope the reference can speak to, without asking them to make unsupported claims.',
+        ],
+      },
+      {
+        heading: 'A sample request you can adapt',
+        paragraphs: [
+          'Subject: Could you be a reference for the [award name] application?',
+          'Hello Ms. Chen, I am applying for the [award name], which recognizes students who have contributed to their community. Would you feel comfortable providing a supportive reference based on our work together on the library reading program? The reference is due on [date] and is submitted through [method]. I have attached the award criteria and a short summary of the tasks I handled. I completely understand if your schedule does not allow it. Thank you for considering it. Best, Jordan',
+          'Make the example your own and include only details that are accurate. Ask the referee what materials would help them most.',
+        ],
+      },
+      {
+        heading: 'Follow up with care and close the loop',
+        paragraphs: [
+          'Send one courteous reminder several days before the deadline if the instructions allow it, especially if the reference portal may send automated email. Check that the referee received the link, not whether they have written a particular thing. If the process requires a confidential reference, respect that boundary.',
+          'After submission, thank the referee. Let them know the result when you hear back, whether or not you win. Keep a private record of who supported which application so you can plan future requests without asking the same person at the last minute.',
+        ],
+        callout: {
+          title: 'Do not write the reference for them',
+          text: 'You can provide context and remind a referee of experiences they observed. The evaluation and wording must remain theirs, and your application should follow the award’s rules about references.',
+        },
+      },
+    ],
+  },
+  {
+    slug: 'how-to-choose-a-university-program-in-canada',
+    title: 'How to Choose a University Program in Canada',
+    description:
+      'Compare Canadian university programs by curriculum, prerequisites, learning environment, cost, and future options—not rankings alone—with a practical decision worksheet.',
+    category: 'University planning',
+    readingTime: '9 min read',
+    publishedAt: '2026-12-06',
+    intro:
+      'Choosing a university program is easier when you compare the actual learning experience rather than relying on a school’s overall reputation. The right fit depends on what you want to study, what the program requires, how you learn, and what trade-offs work for your circumstances.',
+    sections: [
+      {
+        heading: 'Separate the university name from the program experience',
+        paragraphs: [
+          'A university can offer many very different programs. Start with the curriculum: required courses, electives, concentrations, labs, studios, placements, co-op options, and opportunities to explore another subject. Read the current calendar and program pages rather than guessing from a program title.',
+          'Ask what you would be doing in a typical week. Would you spend more time in lectures, tutorials, labs, group projects, field work, independent reading, or placements? The answer can tell you more about fit than a broad ranking.',
+        ],
+      },
+      {
+        heading: 'Use five comparison categories',
+        steps: [
+          { title: 'Academic fit', detail: 'Do the subjects and teaching methods interest you? Are there options to specialize, combine interests, or change direction later?' },
+          { title: 'Admission requirements', detail: 'Check prerequisites, supplementary applications, portfolios, interviews, and selection criteria on the official program page.' },
+          { title: 'Learning environment', detail: 'Consider class formats, campus or commuter experience, support services, accessibility, and the community around the program.' },
+          { title: 'Cost and logistics', detail: 'Compare tuition, housing, transportation, equipment, and the financial support you may qualify for. Include the cost of relocating if relevant.' },
+          { title: 'Future flexibility', detail: 'Explore experiential learning, co-op, research, graduate study routes, and the skills students develop. Treat career outcomes as possibilities, not guarantees.' },
+        ],
+      },
+      {
+        heading: 'Verify details from primary sources',
+        paragraphs: [
+          'Use each university’s official program page, academic calendar, admissions office, financial aid site, and student services pages. If a detail affects your decision and is unclear, ask the institution directly. Requirements and program structures can change, so save the page or note the year you checked it.',
+          'Talk to current students or alumni when you can, but treat one person’s experience as one perspective. Ask what surprised them, what support they used, what a normal week looks like, and what they would investigate before enrolling. Avoid assuming their preferences will match yours.',
+        ],
+        callout: {
+          title: 'A useful question for every program',
+          text: '“What would I actually study and do in the first two years, and what choices become available after that?” This can reveal whether a program’s real structure matches the name that attracted you.',
+        },
+      },
+      {
+        heading: 'Make a weighted decision table',
+        paragraphs: [
+          'List three to five priorities that genuinely matter to you. Give each one a weight from 1 to 3, then rate every program against the evidence you collected. Do not let the total score make the decision automatically; use it to expose trade-offs and questions you still need answered.',
+        ],
+        bullets: [
+          'What is a must-have, and what is merely a preference?',
+          'Which differences can you live with for four years?',
+          'What would make you choose the less familiar option?',
+          'Which assumption should you verify before ranking choices?',
+        ],
+      },
+      {
+        heading: 'Turn your shortlist into an application plan',
+        paragraphs: [
+          'For each serious option, record the prerequisites, application route, extra materials, current deadlines, cost information, and one reason the program fits you. This becomes a practical checklist for applications and helps you write specific “why this program?” responses later.',
+          'Keep a reasonable range of choices, but do not apply to a program solely because it is labelled a safe option. You should be able to picture yourself studying there. Admissions are uncertain, and a well-researched shortlist is a decision tool, not a guarantee.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'how-to-prepare-for-a-university-admissions-interview',
+    title: 'How to Prepare for a University Admissions Interview',
+    description:
+      'Prepare for a university interview with a clear understanding of the format, a bank of authentic examples, thoughtful practice, and a plan for interview day.',
+    category: 'Interviews and admissions',
+    readingTime: '8 min read',
+    publishedAt: '2026-12-06',
+    intro:
+      'A university admissions interview is a conversation, not a performance where every answer needs to sound perfect. Preparation helps you explain your experiences clearly, think through unfamiliar questions, and show how you approach the program’s subject matter.',
+    sections: [
+      {
+        heading: 'Find out what kind of interview to expect',
+        paragraphs: [
+          'Start with the current instructions from the university or program. Confirm whether the interview is individual, panel, group, asynchronous video, or scenario-based; how long it lasts; what technology is required; and whether you may bring notes. Do not rely on another applicant’s description from a different year or program.',
+          'Review what the program says it is looking for. An interview for a professional program may assess communication and judgment; a creative program may ask you to discuss a portfolio; a scholarship interview may focus on goals and contribution. Prepare for the stated format rather than generic interview tricks.',
+        ],
+      },
+      {
+        heading: 'Build a bank of real examples',
+        paragraphs: [
+          'Think of six to eight experiences that show different sides of you: collaboration, initiative, a challenge, learning from feedback, a responsibility outside school, or a change in your thinking. Examples do not need to be extraordinary. They need to be true and detailed enough to answer follow-up questions.',
+        ],
+        steps: [
+          { title: 'Set the scene', detail: 'Give the interviewer enough context to understand the situation.' },
+          { title: 'Explain your role', detail: 'Say what you were responsible for and where your authority ended.' },
+          { title: 'Describe your choices', detail: 'Focus on what you did, how you decided, and who else contributed.' },
+          { title: 'Reflect', detail: 'Share what happened, what you learned, or what you would change next time.' },
+        ],
+      },
+      {
+        heading: 'Practice thinking out loud, not memorizing scripts',
+        paragraphs: [
+          'Ask a friend, teacher, or family member to give you a few questions without telling you the order. Practice answering in a clear beginning, middle, and end. If you need a moment, pause, take a breath, or ask for the question to be repeated. A thoughtful pause is better than racing into an answer you do not understand.',
+          'Record one practice answer if that helps you notice pace, filler words, or unclear examples. Do not rehearse until every response sounds identical. Memorized scripts can become brittle when the question changes, and they may make it harder to listen to the person interviewing you.',
+        ],
+        bullets: [
+          'Why are you interested in this program, specifically?',
+          'Tell me about a time you changed your approach after feedback.',
+          'What is something you are still learning about?',
+          'How would you respond if a group member disagreed with your plan?',
+          'What would you like to ask us about the program?',
+        ],
+      },
+      {
+        heading: 'For scenario questions, show a sensible process',
+        paragraphs: [
+          'You may be given a situation without one perfect answer. Clarify the key facts, identify who could be affected, explain the values or constraints you would consider, and describe a reasonable next step. If you do not know something, say what information you would seek rather than pretending certainty.',
+          'Use examples from your own experience when relevant, but avoid treating a complicated real-world problem as if you can solve it in one sentence. Good judgment includes recognizing limits and knowing when to ask for advice.',
+        ],
+      },
+      {
+        heading: 'Prepare the practical details',
+        paragraphs: [
+          'Confirm the date, time zone, location or video link, expected duration, and any identification or materials required. For a remote interview, test your camera, microphone, connection, and quiet space in advance. Choose clothing that lets you feel comfortable and attentive. Arrive or log in early enough to settle without waiting so long that you become more anxious.',
+          'After the interview, make a private note of what you learned and any follow-up you owe. Send a brief thank-you only if appropriate for the program’s process. Avoid trying to decode every facial expression or comparing answers with other applicants; focus on what you can learn for next time.',
+        ],
+        callout: {
+          title: 'The goal',
+          text: 'Show how you think, listen, learn, and communicate. You are not expected to have a finished answer to every question about your future.',
+        },
+      },
+    ],
+  },
+  {
+    slug: 'summer-before-grade-12-university-application-plan',
+    title: 'Summer Before Grade 12: A University Application Plan',
+    description:
+      'Use the summer before Grade 12 to research programs, organize application materials, strengthen one meaningful priority, and prepare for a calmer fall.',
+    category: 'Grade 12 planning',
+    readingTime: '8 min read',
+    publishedAt: '2026-12-06',
+    intro:
+      'The summer before Grade 12 can create breathing room for application season, but it does not need to become a second school year. Use it to clarify choices, organize information, and make steady progress on one or two priorities. Rest is part of a good plan too.',
+    sections: [
+      {
+        heading: 'Start by checking what your programs require',
+        paragraphs: [
+          'Create a shortlist of programs you may apply to and use their official admissions pages to check prerequisites, supplementary applications, portfolios, interviews, and deadlines. Requirements vary by institution and can change. Note the date you checked each page and plan to verify it again when the current application cycle opens.',
+          'If you are unsure about course prerequisites or your course schedule, contact your guidance counsellor or the institution’s admissions office. It is better to resolve a course question early than discover a gap during application season.',
+        ],
+      },
+      {
+        heading: 'Do a small amount of organized program research',
+        steps: [
+          { title: 'Compare the actual programs', detail: 'Review first-year courses, learning formats, specializations, co-op or placement options, and support resources.' },
+          { title: 'Track application requirements', detail: 'Make a table of prerequisites, extra materials, current deadlines, and where each item is submitted.' },
+          { title: 'Write down your questions', detail: 'Ask a current student, attend an official information session, or contact the program when details are unclear.' },
+          { title: 'Keep a flexible shortlist', detail: 'Include options you would genuinely consider, not choices selected only for their perceived prestige or safety.' },
+        ],
+      },
+      {
+        heading: 'Prepare your application material without trying to pre-write everything',
+        paragraphs: [
+          'Keep a private record of activities, work, caregiving, projects, and responsibilities from Grades 9–11. Note dates, time commitments, what you did, and what you learned. Save examples of work if you have permission. This will help you remember details when application questions arrive.',
+          'If a program is known to ask recurring questions, you can reflect on possible examples and values, but wait for the current prompt before drafting a final response. Programs may change questions or word limits. Your preparation should make you ready to think, not lock you into an answer that does not fit.',
+        ],
+      },
+      {
+        heading: 'Choose one meaningful summer priority',
+        paragraphs: [
+          'If you have time and energy, choose one project, job, course, responsibility, or skill to develop. Give it a clear scope and a finish line. A completed, thoughtful piece of work is often more satisfying than beginning several commitments you cannot sustain.',
+          'If your summer includes paid work, family responsibilities, travel, or recovery from a demanding year, those are real parts of your life. Do not force a new extracurricular into every available hour. You can still prepare by organizing information and making a realistic first-month plan for September.',
+        ],
+      },
+      {
+        heading: 'Set up a calm September launch',
+        bullets: [
+          'Create one calendar for school deadlines, application tasks, work, and personal commitments.',
+          'Block a short weekly admin check for email, applicant portals, and new deadlines.',
+          'List the first three tasks to do when application systems open, but verify instructions in the current cycle.',
+          'Plan a routine that protects sleep, coursework, and time to ask for help.',
+        ],
+        callout: {
+          title: 'A good summer plan has room in it',
+          text: 'Set a small weekly target, then leave unscheduled time. A plan you can follow through on is more useful than an ideal schedule that collapses after the first week.',
+        },
+      },
+    ],
+  },
+  {
+    slug: 'what-to-do-when-your-high-school-grades-drop',
+    title: 'What to Do When Your High School Grades Drop',
+    description:
+      'A practical recovery plan for students facing a grade drop: identify the cause, talk to the right people, focus on high-impact next steps, and protect your wellbeing.',
+    category: 'Academic planning',
+    readingTime: '8 min read',
+    publishedAt: '2026-12-06',
+    intro:
+      'A drop in grades can feel alarming, especially when university plans are on your mind. It is a signal to understand what is happening and respond early—not proof that your future is decided. The right next step depends on the cause, the course, and the time remaining in the term.',
+    sections: [
+      {
+        heading: 'Separate the evidence from the story you are telling yourself',
+        paragraphs: [
+          'Write down what changed: which courses, which assessments, and when the drop began. Then note the facts you know and the questions you still have. “I failed one test” is evidence; “I can never get into university” is a conclusion that does not follow from one result.',
+          'Look for a pattern. Is the difficulty limited to one subject, linked to missing assignments, a change in course level, a health issue, a family responsibility, a workload problem, or a study method that is not working? Understanding the cause helps you choose a response instead of trying random fixes.',
+        ],
+      },
+      {
+        heading: 'Talk to someone who can help you act',
+        paragraphs: [
+          'Contact the teacher, guidance counsellor, or appropriate school support early. Bring a specific question: “I am behind on these two units; what should I prioritize before the next assessment?” Ask about available help, missed work, reassessment rules, course changes, and how current grades are calculated. Policies vary by school and course, so confirm directly.',
+          'If stress, health, accessibility, or family circumstances are affecting school, consider speaking with a trusted adult or qualified support person. You do not need to disclose private details to everyone, but you should not have to solve a serious barrier alone.',
+        ],
+      },
+      {
+        heading: 'Make a two-week recovery plan',
+        steps: [
+          { title: 'List the unfinished work', detail: 'Separate overdue tasks, upcoming assessments, and concepts you do not understand.' },
+          { title: 'Confirm what matters most', detail: 'Ask your teacher which skills or assignments are the highest priority and what can still be completed.' },
+          { title: 'Schedule short, specific study blocks', detail: 'Use a clear task such as “complete five practice questions and mark errors,” not “study chemistry all night.”' },
+          { title: 'Get feedback quickly', detail: 'Bring one attempt or question to a teacher, peer tutor, or school support service so you can correct misunderstandings before they repeat.' },
+          { title: 'Review after two weeks', detail: 'Check what improved, what is still blocked, and whether the plan needs a different kind of support.' },
+        ],
+      },
+      {
+        heading: 'Use study methods that reveal what you can do',
+        paragraphs: [
+          'Rereading notes can feel productive without showing whether you can use the ideas. Try retrieving information from memory, solving practice questions, explaining a concept without looking, and checking your errors. Space shorter sessions across the week and revisit the problems you missed.',
+          'When you get a question wrong, label the reason: misunderstood concept, missed instruction, calculation error, time pressure, or careless transcription. Each type calls for a different adjustment. Keep a small error log and look for repeated patterns.',
+        ],
+      },
+      {
+        heading: 'Revisit university plans with accurate information',
+        paragraphs: [
+          'Admission requirements differ by program and institution. Check current prerequisites and published admissions information on official sites, then talk with your guidance counsellor about your course path. One disappointing mark does not tell you every option available, and no general article can predict an individual admissions decision.',
+          'If your plans need to change, that is a planning decision—not a verdict on your ability. Explore alternate programs, entry routes, transfer options, or a different timeline using official sources. Focus first on your next useful action and get help understanding the choices.',
+        ],
+        callout: {
+          title: 'If this feels overwhelming',
+          text: 'Tell a trusted adult what is happening and ask them to help you take one next step. Academic planning matters, but your health and safety come first.',
+        },
       },
     ],
   },
