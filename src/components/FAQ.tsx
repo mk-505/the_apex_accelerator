@@ -19,14 +19,12 @@ const faqs = [
   {
     question: 'What exactly do I get from Apex Strategy?',
     answer:
-      'A short intake questionnaire, a 2-hour 1-on-1 session, and a written Apex Roadmap delivered within 3 business days. The roadmap comes as a PDF summary, a Notion workspace you own, and a recorded video walkthrough. It covers your reach / match / safe list, the habits to fix, step-by-step plans for research, internships or a passion project, your weekly schedule, a scholarship shortlist and a dated 30-day checklist. You also get the Apex resource library and a 30-minute follow-up call within 60 days.',
+      'A short intake questionnaire, a 2-hour 1-on-1 session, and a written Apex Roadmap delivered within 3 business days. The roadmap covers your reach / match / safe list, the habits to fix, step-by-step plans for research, internships or a passion project, your weekly schedule, a scholarship shortlist and a dated 30-day checklist. You also get the Apex resource library.',
   },
   {
     question: 'How does the upgrade credit work?',
     answer:
       'Start with Apex Strategy. If you upgrade to Apex Momentum or Apex Advantage within 30 days, the full $249 is credited toward your new package.',
-  },
-  {
   },
   {
     question: 'Can I add application support to Strategy or Momentum?',

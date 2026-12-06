@@ -9,10 +9,10 @@ const comparison: { row: string; values: [Cell, Cell, Cell] }[] = [
   { row: 'Reach / match / safe school list', values: [true, true, true] },
   { row: 'Scholarship shortlist', values: [true, true, true] },
   { row: 'Apex resource library', values: [true, true, true] },
-  { row: '30-minute follow-up call', values: [true, true, true] },
-  { row: '45-minute coaching sessions', values: [false, '6 over 1.5–3 months', '12 over 3–6 months'] },
+  { row: 'Dedicated coaching sessions personalized to your roadmap', values: [false, '6 × 45 minutes over 1.5–3 months', '12 × 45 minutes over 3–6 months'] },
   { row: 'Milestone tracking', values: [false, true, true] },
-  { row: 'Message support between sessions', values: [false, true, true] },
+  { row: '24/7 message support', values: [false, true, true] },
+  { row: 'Brainstorming for scholarship and university application questions', values: [false, true, true] },
   { row: 'Ongoing Discord community support', values: [false, true, true] },
   { row: 'Passion project guidance', values: [false, true, true] },
   { row: 'Updated next-phase roadmap', values: [false, true, true] },
@@ -159,6 +159,13 @@ export const Packages = () => {
 
               {pkg.inheritsFrom && (
                 <p className="mb-4 text-sm font-semibold text-foreground">Everything in {pkg.inheritsFrom}:</p>
+              )}
+
+              {pkg.slug !== 'strategy' && (
+                <p className="mb-4 text-xs leading-relaxed text-muted-foreground">
+                  Coaching is tailored to your needs. The points below are some of the ways we may use your sessions
+                  based on your roadmap.
+                </p>
               )}
 
               <ul className="space-y-2.5">
