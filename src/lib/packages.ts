@@ -29,7 +29,7 @@ export const packages: ApexPackage[] = [
     price: 249,
     tagline: '“Tell me what to do.”',
     summary:
-      'A 2-hour session that turns your profile into a written, step-by-step plan for the next 6–12 months.',
+      'A 2-hour session that turns your profile into a written, step-by-step plan for the rest of high school and beyond, tailored to where you are now.',
     features: [
       'Pre-session intake questionnaire',
       '2-hour 1-on-1 strategy session',

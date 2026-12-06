@@ -7,7 +7,7 @@ const heroPoints = [
   },
   {
     label: 'Plan',
-    copy: 'A written, step-by-step roadmap for the next 6–12 months',
+    copy: 'A written, step-by-step roadmap for the rest of high school and beyond',
   },
   {
     label: 'Execute',
