@@ -45,7 +45,7 @@ export const packages: ApexPackage[] = [
   {
     slug: 'momentum',
     name: 'Apex Momentum',
-    price: 1199,
+    price: 1499,
     tagline: '“Keep me on track while I do it.”',
     bestFor: 'Grades 9–11 building their profile',
     inheritsFrom: 'Apex Strategy, plus 1.5–3 months of coaching',
@@ -66,7 +66,7 @@ export const packages: ApexPackage[] = [
   {
     slug: 'advantage',
     name: 'Apex Advantage',
-    price: 2999,
+    price: 3449,
     tagline: '“Help me actually do it.”',
     bestFor: 'Grades 11–12 heading into applications',
     inheritsFrom: 'Apex Momentum over an extended 3–6 month coaching term, plus',
