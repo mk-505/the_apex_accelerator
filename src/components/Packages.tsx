@@ -205,7 +205,7 @@ export const Packages = () => {
             <h3 className="text-sm font-bold uppercase tracking-[0.12em] text-foreground">
               Add to Package 1 or 2 <span className="mx-1 text-primary">/</span> All included in Package 3
             </h3>
-            <p className="text-xs text-muted-foreground">With the application bundle: $1,098 with Strategy · $2,048 with Momentum</p>
+            <p className="text-xs text-muted-foreground">With the application bundle: $1,098 with Strategy · $2,348 with Momentum</p>
           </div>
           <div className="mt-5 grid gap-5 md:grid-cols-3 md:divide-x md:divide-primary/20">
             {applicationAddOns.map((addon) => (
