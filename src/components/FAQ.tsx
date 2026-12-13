@@ -29,7 +29,7 @@ const faqs = [
   {
     question: 'Can I add application support to Strategy or Momentum?',
     answer:
-      'Yes. University application support is $449, scholarship application support is $549, or get both with the complete application bundle for $849 (save $149). Ongoing community support in Discord is included with each option, whether purchased on its own or added to a package; add-ons do not include a consultation. Added to Strategy, the bundle total is $1,098; added to Momentum, it is $2,048. When added to a package, add-ons must be purchased within 30 days of your initial package purchase. Application support is included in Apex Advantage.',
+      'Yes. University application support is $449, scholarship application support is $549, or get both with the complete application bundle for $849 (save $149). Ongoing community support in Discord is included with each option, whether purchased on its own or added to a package; add-ons do not include a consultation. Added to Strategy, the bundle total is $1,098; added to Momentum, it is $2,348. When added to a package, add-ons must be purchased within 30 days of your initial package purchase. Application support is included in Apex Advantage.',
   },
   {
     question: 'How does essay and application editing work?',
@@ -64,7 +64,7 @@ const faqs = [
   {
     question: 'Which package should I choose?',
     answer:
-      'Apex Strategy ($249) if you want a clear written plan and are confident following it yourself. Apex Momentum ($1,199) if you are in Grades 9–11 and want coaching and accountability while you build your profile. Apex Advantage ($2,999) if you are in Grades 11–12 and want hands-on help with applications, essays, scholarships and interviews. Not sure? Book a free 15-minute call.',
+      'Apex Strategy ($249) if you want a clear written plan and are confident following it yourself. Apex Momentum ($1,499) if you are in Grades 9–11 and want coaching and accountability while you build your profile. Apex Advantage ($3,449) if you are in Grades 11–12 and want hands-on help with applications, essays, scholarships and interviews. Not sure? Book a free 15-minute call.',
   },
 ];
 
