@@ -28,17 +28,17 @@ const comparison: { row: string; values: [Cell, Cell, Cell] }[] = [
 const applicationAddOns = [
   {
     name: 'University application support',
-    price: 449,
+    price: Inquire,
     description: 'University application writing support + edits, with ongoing community support in Discord.',
   },
   {
     name: 'Scholarship application support',
-    price: 549,
+    price: Inquire,
     description: 'Scholarship application writing support + edits, with ongoing community support in Discord.',
   },
   {
     name: 'Complete application bundle',
-    price: 849,
+    price: Inquire,
     description: 'University + scholarship application writing support and edits, with ongoing community support in Discord.',
     saving: 149,
   },
